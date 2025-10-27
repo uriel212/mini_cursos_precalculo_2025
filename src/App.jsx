@@ -7,8 +7,6 @@ import LinearQuadratic from '@pages/LinearQuadratic'; // legacy combined page (n
 import LinearFunction from '@pages/LinearFunction';
 import QuadraticFunction from '@pages/QuadraticFunction';
 import InverseFunction from '@pages/InverseFunction';
-import FunctionZeros from '@pages/FunctionZeros';
-import RationalFunctions from '@pages/RationalFunctions';
 import Equations from '@pages/Equations';
 import LinearEquations from '@pages/LinearEquations';
 import QuadraticEquations from '@pages/QuadraticEquations';
@@ -22,8 +20,6 @@ import QuizInequalities from '@pages/quizzes/QuizInequalities';
 import QuizLinearFunction from '@pages/quizzes/QuizLinearFunction';
 import QuizQuadraticFunction from '@pages/quizzes/QuizQuadraticFunction';
 import QuizInverseFunction from '@pages/quizzes/QuizInverseFunction';
-import QuizRationalFunctions from '@pages/quizzes/QuizRationalFunctions';
-import QuizFunctionZeros from '@pages/quizzes/QuizFunctionZeros';
 
 function App() {
   return (
@@ -38,8 +34,6 @@ function App() {
             <Route path="/curso/funcion-lineal" element={<LinearFunction />} />
             <Route path="/curso/funcion-cuadratica" element={<QuadraticFunction />} />
             <Route path="/curso/funcion-inversa" element={<InverseFunction />} />
-            <Route path="/curso/raices-cero" element={<FunctionZeros />} />
-            <Route path="/curso/funciones-racionales" element={<RationalFunctions />} />
             <Route path="/curso/ecuaciones" element={<Equations />} />
             <Route path="/curso/ecuaciones-lineales" element={<LinearEquations />} />
             <Route path="/curso/ecuaciones-cuadraticas" element={<QuadraticEquations />} />
@@ -53,8 +47,6 @@ function App() {
             <Route path="/quiz/funcion-lineal" element={<QuizLinearFunction />} />
             <Route path="/quiz/funcion-cuadratica" element={<QuizQuadraticFunction />} />
             <Route path="/quiz/funcion-inversa" element={<QuizInverseFunction />} />
-            <Route path="/quiz/funciones-racionales" element={<QuizRationalFunctions />} />
-            <Route path="/quiz/raices-cero" element={<QuizFunctionZeros />} />
           </Routes>
         </main>
         <Footer />

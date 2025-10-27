@@ -50,30 +50,6 @@ export const quizzes = {
       explanation: 'Con m ≠ 0, es biyectiva (ℝ→ℝ) y tiene inversa.'
     }
   ],
-  'funciones-racionales': [
-    {
-      id: 'fr-1',
-      type: 'multiple',
-      prompt: 'Una función racional es...',
-      options: ['Una suma de funciones', 'Una división de funciones', 'Una raíz cuadrada', 'Una recta'],
-      correctAnswer: 'Una división de funciones',
-      explanation: 'Por definición, f(x) = P(x) / Q(x) con Q(x) ≠ 0.'
-    },
-    {
-      id: 'fr-2',
-      type: 'numeric',
-      prompt: 'En f(x) = 1/x, ¿qué valor NO está permitido para x?',
-      correctAnswer: 0,
-      explanation: 'No se puede dividir entre 0.'
-    },
-    {
-      id: 'fr-3',
-      type: 'numeric',
-      prompt: 'En f(x) = (2x + 1) / (x - 3), ¿dónde hay una asíntota vertical?',
-      correctAnswer: 3,
-      explanation: 'Cuando el denominador es 0: x - 3 = 0 ⇒ x = 3.'
-    }
-  ],
   'ecuaciones': [
     {
       id: 'eq-1',
@@ -257,32 +233,6 @@ quizzes['funcion-inversa'] = [
     options: ['x=0', 'y=0', 'y=x', 'x=y²'],
     correctAnswer: 'y=x',
     explanation: 'Reflejo en la línea y=x.'
-  }
-];
-
-quizzes['raices-cero'] = [
-  {
-    id: 'rc-1',
-    type: 'numeric',
-    prompt: 'Cero de y=3x-6: ¿x=?',
-    correctAnswer: 2,
-    explanation: '3x-6=0 ⇒ x=2.'
-  },
-  {
-    id: 'rc-2',
-    type: 'multiple',
-    prompt: '¿Cuántos ceros puede tener una cuadrática?',
-    options: ['0, 1 o 2', 'Siempre 2', 'Siempre 1', 'Infinitos'],
-    correctAnswer: '0, 1 o 2',
-    explanation: 'Depende del discriminante.'
-  },
-  {
-    id: 'rc-3',
-    type: 'multiple',
-    prompt: 'Los ceros son los puntos donde la gráfica...',
-    options: ['Toca el eje Y', 'Toca el eje X', 'Tiene máximo', 'Tiene mínimo'],
-    correctAnswer: 'Toca el eje X',
-    explanation: 'Intersecciones con el eje X.'
   }
 ];
 

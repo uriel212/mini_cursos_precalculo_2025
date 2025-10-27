@@ -1,4 +1,5 @@
 import { Link } from 'react-router-dom';
+import FunctionGraph from '@components/FunctionGraph';
 
 const LinearFunction = () => {
   return (
@@ -9,13 +10,102 @@ const LinearFunction = () => {
           <p className="text-2xl text-gray-700">Descubre las líneas rectas del mundo de las funciones</p>
         </div>
 
+        {/* Video explicativo */}
+        <section className="bg-white rounded-3xl shadow-xl p-8 mb-8">
+          <h2 className="text-3xl font-bold text-blue-600 mb-6 flex items-center gap-3">
+            <span>🎥</span> Video Explicativo
+          </h2>
+          <div className="relative" style={{ paddingBottom: '56.25%', height: 0 }}>
+            <iframe 
+              style={{ position: 'absolute', top: 0, left: 0, width: '100%', height: '100%', borderRadius: '15px' }}
+              src="https://www.youtube.com/embed/jNLE5lBXxr4" 
+              title="Función Lineal - Video Explicativo" 
+              frameBorder="0" 
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
+              referrerPolicy="strict-origin-when-cross-origin" 
+              allowFullScreen
+            />
+          </div>
+          <p className="text-gray-600 mt-4 text-center">
+            📚 Mira el video completo para entender las funciones lineales
+          </p>
+        </section>
+
         {/* ¿Qué es? */}
         <section className="bg-white rounded-3xl shadow-xl p-8 mb-8">
           <h2 className="text-3xl font-bold text-blue-600 mb-6 flex items-center gap-3"><span>🤔</span> ¿Qué es una función lineal?</h2>
-          <p className="text-lg text-gray-700 leading-relaxed">
+          <p className="text-lg text-gray-700 leading-relaxed mb-6">
             Una función lineal dibuja una línea recta. Su forma es <span className="font-mono font-bold bg-blue-100 px-2 py-1 rounded">y = mx + b</span>,
             donde <strong>m</strong> es la pendiente (qué tanto sube o baja) y <strong>b</strong> es el punto donde toca el eje Y.
           </p>
+
+          {/* Gráfica de ejemplo */}
+          <div className="mt-6">
+            <h3 className="text-xl font-bold text-blue-600 mb-4">📊 Ejemplo visual: f(x) = 2x + 1</h3>
+            <FunctionGraph 
+              func={(x) => 2 * x + 1}
+              title="y = 2x + 1"
+              color="#3b82f6"
+              xMin={-5}
+              xMax={5}
+              yMin={-5}
+              yMax={12}
+            />
+            <p className="text-gray-600 mt-3 text-center">
+              ✨ Observa cómo la línea es completamente recta. La pendiente m=2 hace que suba rápido.
+            </p>
+          </div>
+        </section>
+
+        {/* Ejemplos con gráficas */}
+        <section className="bg-white rounded-3xl shadow-xl p-8 mb-8">
+          <h2 className="text-3xl font-bold text-purple-600 mb-6 flex items-center gap-3">
+            <span>📈</span> Diferentes pendientes
+          </h2>
+          
+          <div className="space-y-6">
+            {/* Pendiente positiva */}
+            <div>
+              <h3 className="text-xl font-bold text-green-600 mb-3">🔼 Pendiente Positiva: f(x) = x + 2</h3>
+              <FunctionGraph 
+                func={(x) => x + 2}
+                title="y = x + 2 (sube hacia la derecha)"
+                color="#10b981"
+                xMin={-5}
+                xMax={5}
+                yMin={-5}
+                yMax={8}
+              />
+            </div>
+
+            {/* Pendiente negativa */}
+            <div className="mt-6">
+              <h3 className="text-xl font-bold text-red-600 mb-3">🔽 Pendiente Negativa: f(x) = -x + 3</h3>
+              <FunctionGraph 
+                func={(x) => -x + 3}
+                title="y = -x + 3 (baja hacia la derecha)"
+                color="#ef4444"
+                xMin={-5}
+                xMax={5}
+                yMin={-5}
+                yMax={8}
+              />
+            </div>
+
+            {/* Pendiente cero */}
+            <div className="mt-6">
+              <h3 className="text-xl font-bold text-gray-600 mb-3">➡️ Pendiente Cero: f(x) = 3</h3>
+              <FunctionGraph 
+                func={(x) => 3}
+                title="y = 3 (línea horizontal)"
+                color="#6b7280"
+                xMin={-5}
+                xMax={5}
+                yMin={-2}
+                yMax={6}
+              />
+            </div>
+          </div>
         </section>
 
         {/* Dominio y codominio */}

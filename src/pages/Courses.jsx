@@ -51,22 +51,6 @@ const Courses = () => {
       color: 'bg-linear-to-br from-teal-400 to-cyan-600',
       path: '/curso/funcion-inversa',
       courseKey: 'funcion-inversa'
-    },
-    {
-      title: 'Funciones Racionales',
-      description: 'Aprende a dividir funciones de manera divertida',
-      icon: '➗',
-      color: 'bg-linear-to-br from-green-400 to-green-600',
-      path: '/curso/funciones-racionales',
-      courseKey: 'funciones-racionales'
-    },
-    {
-      title: 'Ceros de una Función',
-      description: 'Dónde f(x) = 0',
-      icon: '🧩',
-      color: 'bg-linear-to-br from-amber-400 to-yellow-600',
-      path: '/curso/raices-cero',
-      courseKey: 'raices-cero'
     }
   ];
 

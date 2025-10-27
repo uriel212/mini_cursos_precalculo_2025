@@ -1,4 +1,5 @@
 import { Link } from 'react-router-dom';
+import FunctionGraph from '@components/FunctionGraph';
 
 const QuadraticFunction = () => {
   return (
@@ -9,13 +10,120 @@ const QuadraticFunction = () => {
           <p className="text-2xl text-gray-700">Parábolas: sonrisas y montañas</p>
         </div>
 
+        {/* Video explicativo */}
+        <section className="bg-white rounded-3xl shadow-xl p-8 mb-8">
+          <h2 className="text-3xl font-bold text-purple-600 mb-6 flex items-center gap-3">
+            <span>🎥</span> Video Explicativo
+          </h2>
+          <div className="relative" style={{ paddingBottom: '56.25%', height: 0 }}>
+            <iframe 
+              style={{ position: 'absolute', top: 0, left: 0, width: '100%', height: '100%', borderRadius: '15px' }}
+              src="https://www.youtube.com/embed/EifZrPGca4M" 
+              title="Función Cuadrática - Video Explicativo" 
+              frameBorder="0" 
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
+              referrerPolicy="strict-origin-when-cross-origin" 
+              allowFullScreen
+            />
+          </div>
+          <p className="text-gray-600 mt-4 text-center">
+            📚 Mira el video completo para entender mejor las funciones cuadráticas
+          </p>
+        </section>
+
         {/* ¿Qué es? */}
         <section className="bg-white rounded-3xl shadow-xl p-8 mb-8">
           <h2 className="text-3xl font-bold text-purple-600 mb-6 flex items-center gap-3"><span>🤔</span> ¿Qué es una función cuadrática?</h2>
-          <p className="text-lg text-gray-700 leading-relaxed">
+          <p className="text-lg text-gray-700 leading-relaxed mb-6">
             Tiene forma <span className="font-mono font-bold bg-purple-100 px-2 py-1 rounded">y = ax² + bx + c</span>.
             Su gráfica es una parábola (una U o una U invertida).
           </p>
+
+          {/* Gráfica de ejemplo */}
+          <div className="mt-6">
+            <h3 className="text-xl font-bold text-purple-600 mb-4">📊 Ejemplo visual: f(x) = x² - 4x + 3</h3>
+            <FunctionGraph 
+              func={(x) => x*x - 4*x + 3}
+              title="y = x² - 4x + 3"
+              color="#9333ea"
+              xMin={-2}
+              xMax={6}
+              yMin={-2}
+              yMax={8}
+            />
+            <p className="text-gray-600 mt-3 text-center">
+              ✨ Esta parábola abre hacia arriba (a=1 es positivo) y tiene su punto más bajo en el vértice.
+            </p>
+          </div>
+        </section>
+
+        {/* Ejemplos con diferentes parábolas */}
+        <section className="bg-white rounded-3xl shadow-xl p-8 mb-8">
+          <h2 className="text-3xl font-bold text-pink-600 mb-6 flex items-center gap-3">
+            <span>🎨</span> Diferentes Parábolas
+          </h2>
+          
+          <div className="space-y-6">
+            {/* Parábola hacia arriba */}
+            <div>
+              <h3 className="text-xl font-bold text-green-600 mb-3">😊 Abre hacia arriba: f(x) = x²</h3>
+              <FunctionGraph 
+                func={(x) => x * x}
+                title="y = x² (parábola básica)"
+                color="#10b981"
+                xMin={-5}
+                xMax={5}
+                yMin={-1}
+                yMax={10}
+              />
+              <p className="text-gray-600 mt-2">Cuando a &gt; 0, la parábola sonríe ☺️</p>
+            </div>
+
+            {/* Parábola hacia abajo */}
+            <div className="mt-6">
+              <h3 className="text-xl font-bold text-red-600 mb-3">☹️ Abre hacia abajo: f(x) = -x² + 4</h3>
+              <FunctionGraph 
+                func={(x) => -x*x + 4}
+                title="y = -x² + 4 (parábola invertida)"
+                color="#ef4444"
+                xMin={-4}
+                xMax={4}
+                yMin={-8}
+                yMax={5}
+              />
+              <p className="text-gray-600 mt-2">Cuando a &lt; 0, la parábola está triste ☹️</p>
+            </div>
+
+            {/* Parábola desplazada */}
+            <div className="mt-6">
+              <h3 className="text-xl font-bold text-blue-600 mb-3">🎯 Con vértice en (2, -1): f(x) = (x-2)² - 1</h3>
+              <FunctionGraph 
+                func={(x) => (x - 2) * (x - 2) - 1}
+                title="y = (x-2)² - 1"
+                color="#3b82f6"
+                xMin={-2}
+                xMax={6}
+                yMin={-3}
+                yMax={8}
+              />
+              <p className="text-gray-600 mt-2">El vértice se movió al punto (2, -1) 📍</p>
+            </div>
+
+            {/* Parábola más ancha */}
+            <div className="mt-6">
+              <h3 className="text-xl font-bold text-orange-600 mb-3">📏 Más ancha: f(x) = 0.5x²</h3>
+              <FunctionGraph 
+                func={(x) => 0.5 * x * x}
+                title="y = 0.5x² (más abierta)"
+                color="#f97316"
+                xMin={-5}
+                xMax={5}
+                yMin={-1}
+                yMax={8}
+              />
+              <p className="text-gray-600 mt-2">Cuando |a| es pequeño, la parábola es más ancha 🎪</p>
+            </div>
+          </div>
         </section>
 
         {/* Dominio y codominio */}

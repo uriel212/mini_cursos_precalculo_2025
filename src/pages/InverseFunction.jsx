@@ -9,6 +9,27 @@ const InverseFunction = () => {
           <p className="text-2xl text-gray-700">Deshacer lo que hace la función</p>
         </div>
 
+        {/* Video explicativo */}
+        <section className="bg-white rounded-3xl shadow-xl p-8 mb-8">
+          <h2 className="text-3xl font-bold text-teal-600 mb-6 flex items-center gap-3">
+            <span>🎥</span> Video Explicativo
+          </h2>
+          <div className="relative" style={{ paddingBottom: '56.25%', height: 0 }}>
+            <iframe 
+              style={{ position: 'absolute', top: 0, left: 0, width: '100%', height: '100%', borderRadius: '15px' }}
+              src="https://www.youtube.com/embed/QsT2zdQUw4I" 
+              title="Función Inversa - Video Explicativo" 
+              frameBorder="0" 
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
+              referrerPolicy="strict-origin-when-cross-origin" 
+              allowFullScreen
+            />
+          </div>
+          <p className="text-gray-600 mt-4 text-center">
+            📚 Mira el video completo para dominar las funciones inversas
+          </p>
+        </section>
+
         <section className="bg-white rounded-3xl shadow-xl p-8 mb-8">
           <h2 className="text-3xl font-bold text-teal-600 mb-6 flex items-center gap-3"><span>🤔</span> ¿Qué es la inversa?</h2>
           <p className="text-lg text-gray-700 leading-relaxed">

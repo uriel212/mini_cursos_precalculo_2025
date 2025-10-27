@@ -13,6 +13,27 @@ const Inequalities = () => {
           </p>
         </div>
 
+        {/* Video explicativo */}
+        <section className="bg-white rounded-3xl shadow-xl p-8 mb-8">
+          <h2 className="text-3xl font-bold text-orange-600 mb-6 flex items-center gap-3">
+            <span>🎥</span> Video Explicativo
+          </h2>
+          <div className="relative" style={{ paddingBottom: '56.25%', height: 0 }}>
+            <iframe 
+              style={{ position: 'absolute', top: 0, left: 0, width: '100%', height: '100%', borderRadius: '15px' }}
+              src="https://www.youtube.com/embed/QJ5lId95WvM" 
+              title="Inecuaciones - Video Explicativo" 
+              frameBorder="0" 
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
+              referrerPolicy="strict-origin-when-cross-origin" 
+              allowFullScreen
+            />
+          </div>
+          <p className="text-gray-600 mt-4 text-center">
+            📚 Mira el video completo para entender las inecuaciones
+          </p>
+        </section>
+
         {/* Qué son las inecuaciones */}
         <section className="bg-white rounded-3xl shadow-xl p-8 mb-8">
           <h2 className="text-3xl font-bold text-orange-600 mb-6 flex items-center gap-3">
